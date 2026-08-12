@@ -1,5 +1,5 @@
-<img width="1217" height="725" alt="Screenshot 2026-08-12 173327" src="https://github.com/user-attachments/assets/86cd6ef9-58f8-432b-9a01-62b34bdf526a" /><img width="1217" height="725" alt="Screenshot 2026-08-12 173327" src="https://github.com/user-attachments/assets/5d3c3a34-b669-4128-a768-2381c117239d" />Supply Chain Analytics Dashboard
-Project Overview
+
+## Project Overview
 
 This project is an end-to-end Supply Chain Analytics solution developed using Power BI.
 
