@@ -100,3 +100,25 @@ Products Below Reorder Level
 
 <img width="1213" height="719" alt="Screenshot 2026-08-12 173513" src="https://github.com/user-attachments/assets/9f821312-0aa6-4055-b12b-67ca2c55acde" />
 
+
+# Supply Chain Analytics Dashboard
+2
+ 
+3
+## Live Dashboard
+4
+ 
+5
+## Power BI Dashboard:
+6
+(https://app.powerbi.com/view?r=eyJrIjoiOTI2NWZkOTMtZDBjOS00NzUxLTgzYjUtOWE2YTEwOTcxYTZkIiwidCI6IjgwNTAyNTZmLWEyMGQtNGI3Ny04YTllLTI5NDBkZmM3YzIyNSJ9)
+7
+ 
+8
+## Project Overview
+9
+ 
+10
+Developed an end-to-end Supply Chain Analytics Dashboard using Power BI, Excel, and DAX.
+Show more lines
+
